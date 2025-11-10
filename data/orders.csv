@@ -1,0 +1,11 @@
+order_id,customer,item,category,quantity,price,date
+1,Alice,Keyboard,Peripherals,1,50.00,2025-01-01
+2,Bob,Mouse,Peripherals,2,25.00,2025-01-02
+3,Alice,Monitor,Displays,1,150.00,2025-01-02
+4,Cara,Mouse,Peripherals,1,25.00,2025-01-03
+5,Dan,Laptop,Computers,1,800.00,2025-01-04
+6,Erin,USB-C Cable,Accessories,3,10.00,2025-01-05
+7,Frank,Laptop,Computers,1,900.00,2025-01-06
+8,Bob,Monitor,Displays,2,150.00,2025-01-06
+9,Alice,Mouse,Peripherals,1,25.00,2025-01-07
+10,Cara,Keyboard,Peripherals,1,50.00,2025-01-08
