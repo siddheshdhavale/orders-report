@@ -1,3 +1,4 @@
+# Unit tests written with pytest for repeatable verification
 from orders_report.core import Order, build_report, top_items
 
 

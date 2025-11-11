@@ -3,6 +3,7 @@ from .core import load_orders, build_report, top_items
 
 
 def main() -> None:
+    # argparse --> clean ui for reusability
     parser = argparse.ArgumentParser(description="Generate an orders report.")
     parser.add_argument("csv_path", help="Path to orders CSV")
     parser.add_argument("--topn", type=int, default=5, help="How many top items to show")

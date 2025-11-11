@@ -1,11 +1,12 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
-from typing import Dict, Iterable, List, Tuple
+from dataclasses import dataclass   # for structured immutable data
+from typing import Dict, Iterable, List, Tuple  # type hints for clarity and static hints
 import csv
 from collections import defaultdict
 
 
+# data class for representing each order record
 @dataclass(frozen=True)
 class Order:
     order_id: str
@@ -17,6 +18,7 @@ class Order:
     date: str  # keep as string for this demo
 
 
+# data class for computed report values
 @dataclass
 class Report:
     total_revenue: float
@@ -29,6 +31,7 @@ class Report:
         return 0.0 if self.order_count == 0 else self.total_revenue / self.order_count
 
 
+# function with explicit type hints for static analysis (mypy)
 def load_orders(csv_path: str) -> List[Order]:
     orders: List[Order] = []
     with open(csv_path, newline="") as fh:
@@ -61,6 +64,7 @@ def build_report(orders: Iterable[Order]) -> Report:
         by_item[o.item] += amount
         count += 1
 
+    #All results rounded for consistency and readability
     return Report(
         total_revenue=round(total, 2),
         order_count=count,

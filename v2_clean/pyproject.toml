@@ -1,3 +1,9 @@
+# ✅ Tooling setup for maintaining consistent code quality
+# black  → auto-formatting
+# flake8 → style and error linting
+# mypy   → static type checking
+# pytest → testing
+
 [project]
 name = "orders-report"
 version = "0.1.0"
